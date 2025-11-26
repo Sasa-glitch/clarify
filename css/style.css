@@ -1,0 +1,829 @@
+:root {
+    /* Brand / Accent */
+    --accent-color: #ea580c;
+    --accent-dark: #c3410c;
+    --accent-muted: #4a5565;
+    --accent-light-muted: #d1d5db;
+    --accent-dark-muted: #364153;
+    --head-text: #7c2d12;
+    /* Backgrounds */
+    --bg-main: #f9f7f6; /* Soft cream background */
+    --bg-light: #ffffff; /* Pure white (cards, sections) */
+    --bg-muted: #fcede4;
+    /* linear grediants */
+    --deg-gred: 45deg;
+    --start-gred: var(--bg-light);
+    --mid-gred: var(--bg-main);
+    --end-gred: var(--bg-light);
+    --two-step-gred: linear-gradient(
+        var(--deg-gred),
+        var(--start-gred),
+        var(--end-gred)
+    );
+
+    --three-step-gred: linear-gradient(
+        var(--deg-gred),
+        var(--start-gred),
+        var(--mid-gred),
+        var(--end-gred)
+    );
+
+    /* weights */
+    --light-weight: 300;
+
+    /* size */
+    --font-size-sm: 0.8rem;
+    --font-size-md: 1.125rem;
+
+    /* transation */
+    --trans: all 0.3s linear;
+
+    /* box shadow */
+    --box-shadow: 10px 10px 2rem #0005;
+}
+
+span,
+a {
+    display: inline-block;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    color: var(--accent-muted);
+    /* background-color: red; */
+}
+
+.fs-sm {
+    font-size: var(--font-size-sm);
+}
+
+.fs-md {
+    font-size: var(--font-size-md);
+}
+
+.text-accent {
+    color: var(--accent-color);
+}
+
+.text-head {
+    color: var(--head-text);
+}
+
+.text-accent-muted {
+    color: var(--accent-dark-muted);
+}
+
+.bg-body-darker {
+    --deg-gred: 45deg;
+    --start-gred: var(--bg-light);
+    --mid-gred: var(--bg-main);
+    --end-gred: var(--bg-light);
+    background-image: linear-gradient(
+        var(--deg-gred),
+        var(--bg-light),
+        var(--bg-main),
+        var(--bg-light)
+    );
+}
+
+.bg-accent {
+    background-color: var(--accent-color);
+}
+
+.bg-accent-dark {
+    background-color: var(--accent-dark);
+}
+
+.bg-muted {
+    background-color: var(--bg-muted);
+}
+
+.bg-muted-dark {
+    background-color: var(--bg-muted);
+}
+
+.btn-accent {
+    border: none;
+    position: relative;
+    color: #fff;
+    padding-block: 1rem;
+    padding-inline: 2.5rem;
+    --start-gred: #e9570c;
+    --end-gred: #c3420c;
+    --deg-gred: 90deg;
+    background-image: linear-gradient(
+        var(--deg-gred),
+        var(--start-gred),
+        var(--end-gred)
+    );
+    transition: all 0.5s;
+    bottom: 0;
+}
+
+.triple-grad {
+    background-image: linear-gradient(
+        var(--deg-gred),
+        var(--start-gred),
+        var(--mid-gred),
+        var(--end-gred)
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.t-grad-1 {
+    --deg-gred: 90deg;
+    --start-gred: var(--head-text);
+    --mid-gred: var(--accent-color);
+    --end-gred: var(--accent-dark);
+}
+
+.grad {
+    background-image: linear-gradient(
+        var(--deg-gred),
+        var(--start-gred),
+        var(--end-gred)
+    );
+    background-clip: text;
+    color: transparent;
+}
+
+.grad-1 {
+    --deg-gred: 90deg;
+    --start-gred: #fa903b;
+    --end-gred: var(--accent-color);
+}
+
+.grad-2 {
+    --deg-gred: 90deg;
+    --start-gred: var(--accent-color);
+    --end-gred: var(--accent-dark);
+}
+
+.fly:hover {
+    bottom: 10px;
+    box-shadow: var(--box-shadow);
+}
+
+.btn-accent-sec {
+    color: var(--accent-dark-muted);
+    padding-block: 1rem;
+    padding-inline: 2.5rem;
+    background-color: transparent;
+    border: 2px solid var(--accent-light-muted);
+    transition: var(--trans);
+}
+
+.btn-accent-sec:hover {
+    color: var(--accent-color);
+    border-color: var(--accent-color);
+}
+
+section:not(#hero) {
+    padding-block: 6rem;
+}
+
+.section-head {
+    margin-bottom: 80px;
+}
+
+.section-head h1 {
+    font-size: 3rem;
+    font-weight: 900;
+}
+
+.section-head {
+    max-width: 48rem;
+    margin-inline: auto;
+    font-size: 1.3rem;
+}
+
+/* 1-00 navbar */
+
+nav .navbar-brand .icon-holder {
+    width: 2.5rem;
+    height: 2.5rem;
+    background-color: var(--accent-color);
+    border-radius: 0.5rem;
+}
+
+nav.navbar .dropdown-menu ul {
+    list-style: none;
+}
+
+nav.navbar .dropdown-toggle::after {
+    display: inline-block;
+    margin-left: 0.3rem;
+    vertical-align: 0.15rem;
+    border: none;
+    font-family: FontAwesome;
+    content: "\f078";
+    transition: var(--trans);
+    font-size: 0.65rem;
+}
+
+.navbar-nav .nav-link.active::after,
+.navbar-nav .nav-link.show::after {
+    transform: rotate(-180deg);
+}
+
+.navbar-nav .nav-link {
+    position: relative;
+    transition: var(--trans);
+}
+
+.navbar-nav .nav-link:not(.dropdown-toggle)::before {
+    content: "";
+    width: 0%;
+    height: 2px;
+    background-color: var(--accent-color);
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    transition: var(--trans);
+}
+
+.navbar-nav .nav-link.active {
+    color: var(--accent-color);
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--accent-color);
+}
+
+nav .btn-accent,
+nav .btn {
+    padding: 0.75rem 2rem;
+    flex: 0 0 auto;
+    transition: var(--trans);
+}
+
+nav .btn {
+    border: 2px solid var(--accent-muted);
+}
+
+nav .btn:hover {
+    color: var(--accent-color);
+}
+
+nav .btn-accent:hover {
+    box-shadow: 0 3px 10px 0px #0009;
+}
+
+nav .navbar-nav .dropdown-menu .icon-holder {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    background-color: #f9ece6;
+    border-radius: .5rem;
+    color: var(--accent-color);
+    transition: var(--trans);
+}
+
+nav .navbar-nav .dropdown-menu .tab-holder:hover .icon-holder{
+    transform: scale(1.15);
+}
+
+nav .navbar-nav .dropdown-menu .tab-holder:hover .main-text {
+    color: var(--accent-color);
+}
+
+nav .navbar-nav .dropdown-menu .tab-holder:hover {
+    background-color: var(--bg-main);
+}
+
+@media (width >= 992px) {
+    .navbar-nav .nav-link.active::before {
+        width: 100%;
+    }
+    nav .btn {
+        border: none;
+    }
+    nav .navbar-nav .dropdown-menu {
+        width: 80vw;
+        transform: translateX(-17%);
+    }
+}
+
+@media (width <= 992px) {
+    nav .navbar-nav .dropdown-menu {
+        max-height: 30vh;
+        overflow: auto;
+    }
+}
+
+/* End 1-00 navbar */
+
+/* 2-00 hero */
+#hero {
+    padding-bottom: 1.25rem;
+    padding-top: 4.8rem;
+}
+
+#hero h1 {
+    font-size: 4rem;
+    font-weight: 900;
+}
+
+#hero .hero_content--badge {
+    background-color: var(--bg-muted);
+    font-size: var(--font-size-sm);
+}
+
+#hero figure {
+    isolation: isolate;
+}
+
+#hero figure::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: white;
+    top: 0;
+    left: 0;
+    border-radius: 1rem;
+    z-index: -1;
+}
+#hero figure::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: var(--bg-muted);
+    top: 0;
+    left: 0;
+    border-radius: 1rem;
+    transform: rotate(2deg);
+    z-index: -2;
+}
+
+#hero .icon-holder-top,
+#hero .icon-holder-bot {
+    position: absolute;
+    width: 5rem;
+    height: 5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 1rem;
+}
+
+#hero .icon-holder-bot {
+    background-image: linear-gradient(
+        135deg,
+        var(--accent-dark),
+        var(--accent-color)
+    );
+    bottom: 0;
+    left: 0;
+    transform: translate(-40%, 40%);
+}
+#hero .icon-holder-top {
+    background-image: linear-gradient(135deg, #fa8d38, var(--accent-color));
+    top: 0;
+    right: 0;
+    transform: translate(40%, -40%);
+}
+
+/* End 2-00 hero */
+
+/* 3-00 start service */
+
+#service .card-item {
+    background-color: white;
+}
+
+/* we need them for the tech section */
+.card-item {
+    border-radius: 1rem;
+    background-color: white;
+    position: relative;
+    transition: var(--trans);
+}
+.card-item .card_icon {
+    width: 4rem;
+    height: 4rem;
+    border-radius: 1rem;
+    margin-bottom: 1.5rem;
+    transition: var(--trans);
+}
+/* them */
+
+.inner:hover .card-item {
+    bottom: 10px;
+    box-shadow: var(--box-shadow);
+}
+
+#service .inner:hover .card-item .card_icon {
+    transform: scale(1.15);
+}
+
+#service .card-item button i {
+    position: relative;
+    transition: var(--trans);
+    left: 0;
+}
+
+#service .inner:hover .card-item button i {
+    left: 3px;
+}
+
+/* we also need this for tech as it is */
+
+.lgrad {
+    position: relative;
+}
+.lgrad-1::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: linear-gradient(90deg, #ffffff11, #fff0);
+    border-radius: 1rem;
+}
+.lgrad-1-5::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: linear-gradient(90deg, #ffffff33, #fff0);
+    border-radius: 1rem;
+}
+.lgrad-2::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: linear-gradient(90deg, #ffffff49, #fff0);
+    border-radius: 1rem;
+}
+.lgrad-3::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: linear-gradient(135deg, #fff0, #ffffff81);
+    border-radius: 1rem;
+}
+.lgrad-4::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: linear-gradient(-45deg, #fff0, #ffffff81);
+    border-radius: 1rem;
+}
+/* End 3-00 service */
+
+/* 4-00 start tech */
+
+#tech .nav-pills .nav-link.active,
+#tech .nav-pills .show > .nav-link {
+    color: var(--accent-color);
+    background-color: transparent;
+    position: relative;
+}
+
+#tech .nav-pills .nav-link.active::after,
+#tech .nav-pills .show > .nav-link::after {
+    content: "";
+    width: 100%;
+    height: 3px;
+    bottom: 0;
+    left: 0;
+    position: absolute;
+    background-color: var(--accent-color);
+}
+
+#tech .nav-link {
+    padding: 1rem 2rem;
+    color: var(--accent-dark-muted);
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.bg-smoke {
+    background-image: linear-gradient(90deg, #f8f9fb, #f5f6f8);
+}
+
+.bg-ghost {
+    background-image: linear-gradient(90deg, #f9f4ff, #f5edff);
+}
+
+.bg-cornflisk {
+    background-image: linear-gradient(90deg, #fff6eb, #fff1df);
+}
+
+.bg-white-cyan {
+    background-image: linear-gradient(90deg, #eafeff, #dbfcff);
+}
+
+.bg-accent-fire {
+    background-image: linear-gradient(180deg, #fefcde, #fefac7);
+}
+
+.bg-blind {
+    background-color: #0000000a;
+}
+
+.bg-primary-lite {
+    background-color: #00b8db;
+}
+
+.bg-lavender {
+    background-color: #e5f0ff;
+}
+
+.bg-pink {
+    background-color: #ad46ff;
+}
+
+.bg-lime {
+    background-color: #00c951;
+}
+
+.text-pink {
+    color: #ad46ff;
+}
+
+/* End 4-00 technology */
+
+/* 5-00 start testimonials */
+
+#testimon {
+    background-color: #fbfaf7;
+}
+
+#testimon #carouselExampleIndicators {
+    max-width: 64rem;
+    margin-inline: auto;
+    background-image: linear-gradient(135deg, white, white);
+    border-radius: 2rem;
+    transition: var(--trans);
+}
+
+#testimon #carouselExampleIndicators:hover {
+    background-image: linear-gradient(135deg, #fdf9f4b6, white, #fdf9f4af);
+}
+
+#testimon #carouselExampleIndicators .start-icon {
+    width: 4rem;
+    height: 4rem;
+    background-color: #faede7;
+    transition: var(--trans);
+}
+
+#testimon #carouselExampleIndicators:hover .start-icon {
+    transform: scale(1.15);
+}
+
+#testimon #carouselExampleIndicators .carousel-item hr {
+    border: none;
+    display: block;
+    width: 100%;
+    height: 1px;
+    background-image: linear-gradient(90deg, #f5e7e7, #ccc, #f5e7e7);
+}
+
+#testimon #carouselExampleIndicators .carousel-item figure {
+    width: 5.6rem;
+    height: 5.6rem;
+    position: relative;
+    isolation: isolate;
+}
+
+#testimon #carouselExampleIndicators .carousel-item figure .icon-banner {
+    aspect-ratio: 1/1;
+    z-index: 3;
+    background-color: white;
+    width: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+#testimon #carouselExampleIndicators .carousel-item .person-info_data > p {
+    margin-bottom: 0;
+}
+
+#testimon #carouselExampleIndicators .carousel-indicators {
+    position: absolute;
+    bottom: -3rem;
+}
+
+#testimon #carouselExampleIndicators .carousel-indicators [data-bs-target] {
+    width: 0.5rem;
+    height: 0.5rem;
+    background-color: #d1d5dc;
+    border-top: 0px solid transparent;
+    border-bottom: 0px solid transparent;
+    opacity: 1;
+    transition: var(--trans);
+    border-radius: 0.5rem;
+}
+
+#testimon
+    #carouselExampleIndicators
+    .carousel-indicators
+    [data-bs-target].active,
+#testimon
+    #carouselExampleIndicators
+    .carousel-indicators
+    [data-bs-target]:hover {
+    background-color: var(--accent-color);
+}
+
+#testimon
+    #carouselExampleIndicators
+    .carousel-indicators
+    [data-bs-target]:hover {
+    width: 1.5rem;
+}
+
+#testimon
+    #carouselExampleIndicators
+    .carousel-indicators
+    [data-bs-target]:hover:not(:first-child) {
+    opacity: 0.5;
+}
+
+/* End 5-00 testimonals */
+
+/* 6-00 start faq */
+
+#faq .accordion-button:not(.collapsed) {
+    color: var(--head-text);
+    background-color: white;
+    box-shadow: none;
+    font-weight: 700;
+}
+
+#faq #accordionExample {
+    max-width: 60rem;
+    margin: auto;
+}
+
+#faq .accordion-button {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--head-text);
+    background-color: white;
+    border-radius: 1rem 1rem 0 0;
+    overflow-anchor: none;
+    transition: var(--trans);
+    padding: 1.5rem;
+    position: relative;
+}
+
+#faq .accordion-button:hover {
+    background-color: var(--bg-main);
+}
+
+#faq .accordion-item {
+    color: var(--accent-muted);
+    background-color: white;
+    border: 2px solid var(--accent-light-muted);
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+#faq #accordionExample .accordion-button::after {
+    display: none;
+}
+
+#faq .button_icon {
+    width: 2.5rem;
+    height: 2.5rem;
+    background-color: var(--bg-muted);
+    top: 50%;
+    right: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: var(--trans);
+}
+
+#faq .button_icon i {
+    transition: var(--trans);
+}
+
+#faq button[aria-expanded="true"] .button_icon i {
+    transform: rotate(180deg);
+}
+
+/* End 6-00 faq */
+
+/* 7-00 start contact */
+#contact #contact .contact_head.section-head {
+    max-width: 52rem;
+}
+
+#contact .contact_head.section-head h1 {
+    font-size: 4.5rem;
+}
+
+#contact .contact_head.section-head p {
+    font-size: 1.5rem;
+}
+
+#contact form .mb-3 .form-control {
+    background-color: var(--bg-muted);
+    padding: 1rem 1.25rem;
+    border-radius: 1rem;
+    position: relative;
+    transition: var(--trans);
+}
+
+#contact form .mb-3 .form-control:focus {
+    bottom: 3px;
+    box-shadow: var(--box-shadow);
+    background-color: white;
+    border: 2px solid var(--accent-color);
+}
+
+#contact form .mb-3 .radio-label {
+    border: 2px solid var(--bg-muted);
+    border-radius: 1rem;
+    transition: var(--trans);
+    cursor: pointer;
+}
+
+#contact form .mb-3 .radio-label:has(input:checked) {
+    border-color: var(--accent-color);
+}
+
+#contact form .mb-3 .radio-label .change-col {
+    color: #000;
+    transition: var(--trans);
+}
+
+#contact form .mb-3 .radio-label:has(input:checked) .change-col {
+    color: var(--accent-color);
+}
+
+#contact form .mb-3 textarea {
+    resize: none;
+}
+
+#contact form .mb-3 input[type="checkbox"] {
+    accent-color: var(--accent-color);
+    width: 1.2rem;
+    height: 1.2rem;
+    vertical-align: middle;
+}
+
+#contact form .btn-form {
+    background-image: linear-gradient(
+        90deg,
+        var(--accent-color),
+        var(--accent-dark),
+        #fa913b
+    );
+    padding-block: 1.25rem;
+}
+
+#contact form .btn-form i {
+    transition: var(--trans);
+}
+
+#contact form .btn-form:hover i {
+    left: 3px;
+}
+
+/* now the other side */
+
+#contact .end-side .icon-holder {
+    width: 3rem;
+    height: 3rem;
+    background-color: rgba(255, 255, 255, 0.219);
+    border-radius: 1rem;
+    flex: 0 0 auto;
+}
+
+/* End 7-00 contact */
+
+/* 8-00 start footer */
+
+footer .icon-holder {
+    width: 2.5rem;
+    height: 2.5rem;
+    background-color: var(--accent-color);
+    border-radius: 0.5rem;
+}
+
+footer .top-text > p {
+    max-width: 32rem;
+}
+
+footer ul .icon-holder {
+    background-color: var(--bg-muted);
+    color: var(--accent-muted);
+    transition: var(--trans);
+}
+
+footer ul .icon-holder:hover {
+    background-color: var(--accent-color);
+    color: white;
+}
+
+/* End 8-00 footer */
